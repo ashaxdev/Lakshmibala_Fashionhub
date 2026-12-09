@@ -110,7 +110,7 @@ export default async function HomePage() {
         <h2 className="font-display text-2xl sm:text-3xl font-bold text-brand-ink">Combo Offers</h2>
         <p className="text-brand-ink/50 text-sm mt-0.5">Buy together, save together</p>
         <Link href="/combos" className="hidden sm:flex items-center gap-1 text-sm text-brand-magenta font-semibold hover:gap-2 transition-all mt-2">
-          View all <ArrowRight size={14} />
+          View all Combo <ArrowRight size={14} />
         </Link>
       </div>
 
